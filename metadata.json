@@ -1,0 +1,6 @@
+{
+  "name": "Pencapaian Toko",
+  "description": "Kalkulator dan rekap perhitungan pencapaian harian maupun bulanan untuk indikator PSM, PWP, SERGAP, SUGERR, TEBUS 10K, TELUR, STD, NEW MEMBER, BEANSPOT, dan STD MEMBER.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
